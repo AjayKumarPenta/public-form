@@ -1,4 +1,4 @@
-const flowUrl = "YOUR_FLOW_URL_HERE";
+const flowUrl = "https://default98e9ba89e1a14e3890078bdabc25de.1d.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/f6a5bcbb67ad4eb0baa5b1dc4b0311be/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=j-Hnm2DOoKj3PMxRZ9l14O1lyHCI19dn-_wndkSJGw8";
 
 document.getElementById("feedbackForm").addEventListener("submit", async (e) => {
     e.preventDefault();
