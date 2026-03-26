@@ -2,89 +2,158 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Developer Experience Feedback</title>
+    <title>Unified Feedback Portal</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h2>Developer Experience Feedback Form</h2>
+<h1>Unified Feedback Portal</h1>
 
-<form id="feedbackForm">
+<!-- TAB SWITCHER -->
+<div class="tab-container">
+    <button class="tab-button active" onclick="openTab(event, 'formA')">Developer Experience</button>
+    <button class="tab-button" onclick="openTab(event, 'formB')">Documentation Feedback</button>
+</div>
 
-    <label>Category</label>
-    <input type="text" id="category">
+<!-- ========================= -->
+<!-- FORM A (DEVELOPER EXPERIENCE) -->
+<!-- ========================= -->
+<div id="formA" class="tab-content" style="display: block;">
+    <h2>Developer Experience Feedback</h2>
 
-    <label>Registration ID#</label>
-    <input type="text" id="registrationId">
+    <form id="formA_Form">
+        <label>Category</label>
+        <input type="text" id="a_category">
 
-    <label>Start Time</label>
-    <input type="datetime-local" id="startTime">
+        <label>Registration ID</label>
+        <input type="text" id="a_registrationId">
 
-    <label>Completion Time</label>
-    <input type="datetime-local" id="completionTime">
+        <label>Start Time</label>
+        <input type="datetime-local" id="a_startTime">
 
-    <label>Email</label>
-    <input type="email" id="email" required>
+        <label>Completion Time</label>
+        <input type="datetime-local" id="a_completionTime">
 
-    <label>Mobile#</label>
-    <input type="text" id="mobile">
+        <label>Email</label>
+        <input type="email" id="a_email" required>
 
-    <label>Name</label>
-    <input type="text" id="name" required>
+        <label>Mobile</label>
+        <input type="text" id="a_mobile">
 
-    <label>Last Modified Time</label>
-    <input type="datetime-local" id="lastModified">
+        <label>Name</label>
+        <input type="text" id="a_name">
 
-    <label>Email used for Registration</label>
-    <input type="email" id="registrationEmail">
+        <label>Last Modified</label>
+        <input type="datetime-local" id="a_lastModified">
 
-    <label>QC Task Assignment #</label>
-    <input type="text" id="qcTask">
+        <label>Email Used for Registration</label>
+        <input type="email" id="a_registrationEmail">
 
-    <label>Overall Experience Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="overallRating">
+        <label>QC Task ID</label>
+        <input type="text" id="a_qcTask">
 
-    <label>Overall Comments</label>
-    <textarea id="overallComments"></textarea>
+        <label>Overall Rating (1-10)</label>
+        <input type="number" min="1" max="10" id="a_overallRating">
 
-    <label>Developer Workflow Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="workflowRating">
+        <label>Overall Comments</label>
+        <textarea id="a_overallComments"></textarea>
 
-    <label>Workflow Feedback</label>
-    <textarea id="workflowFeedback"></textarea>
+        <label>Workflow Rating</label>
+        <input type="number" min="1" max="10" id="a_workflowRating">
 
-    <label>Documentation Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="documentationRating">
+        <label>Workflow Feedback</label>
+        <textarea id="a_workflowFeedback"></textarea>
 
-    <label>Documentation Feedback</label>
-    <textarea id="documentationFeedback"></textarea>
+        <label>Documentation Rating</label>
+        <input type="number" min="1" max="10" id="a_documentationRating">
 
-    <label>Software Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="softwareRating">
+        <label>Documentation Feedback</label>
+        <textarea id="a_documentationFeedback"></textarea>
 
-    <label>Software Feedback</label>
-    <textarea id="softwareFeedback"></textarea>
+        <label>Software Rating</label>
+        <input type="number" id="a_softwareRating">
 
-    <label>Tooling Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="toolingRating">
+        <label>Software Feedback</label>
+        <textarea id="a_softwareFeedback"></textarea>
 
-    <label>Tooling Feedback</label>
-    <textarea id="toolingFeedback"></textarea>
+        <label>Tooling Rating</label>
+        <input type="number" id="a_toolingRating">
 
-    <label>Hardware Rating (1–10)</label>
-    <input type="number" min="1" max="10" id="hardwareRating">
+        <label>Tooling Feedback</label>
+        <textarea id="a_toolingFeedback"></textarea>
 
-    <label>Hardware Feedback</label>
-    <textarea id="hardwareFeedback"></textarea>
+        <label>Hardware Rating</label>
+        <input type="number" id="a_hardwareRating">
 
-    <label>Wishlist</label>
-    <textarea id="wishlist"></textarea>
+        <label>Hardware Feedback</label>
+        <textarea id="a_hardwareFeedback"></textarea>
 
-    <button type="submit">Submit Feedback</button>
-</form>
+        <label>Wishlist</label>
+        <textarea id="a_wishlist"></textarea>
 
-<p id="message"></p>
+        <button type="submit">Submit Developer Feedback</button>
+    </form>
+
+    <p id="messageA"></p>
+</div>
+
+<!-- ========================= -->
+<!-- FORM B (DOCUMENTATION FEEDBACK) -->
+<!-- ========================= -->
+<div id="formB" class="tab-content">
+    <h2>Documentation Feedback</h2>
+
+    <form id="formB_Form">
+
+        <!-- CONTENT ACCURACY -->
+        <h3>Content Accuracy</h3>
+        <label>CA_a</label><input type="text" id="CA_a">
+        <label>CA_b</label><input type="text" id="CA_b">
+        <label>CA_c</label><input type="text" id="CA_c">
+        <label>CA_d</label><input type="text" id="CA_d">
+        <label>CA_e</label><input type="text" id="CA_e">
+        <label>CA_f</label><input type="text" id="CA_f">
+        <label>CA_g</label><input type="text" id="CA_g">
+
+        <!-- USER FOCUSED & PERSUASIVE -->
+        <h3>User Focused & Persuasive</h3>
+        <label>UFP_a</label><input type="text" id="UFP_a">
+        <label>UFP_b</label><input type="text" id="UFP_b">
+        <label>UFP_c</label><input type="text" id="UFP_c">
+        <label>UFP_d</label><input type="text" id="UFP_d">
+        <label>UFP_e</label><input type="text" id="UFP_e">
+        <label>UFP_f</label><input type="text" id="UFP_f">
+        <label>UFP_g</label><input type="text" id="UFP_g">
+
+        <!-- DISCOVERABLE -->
+        <h3>Discoverability</h3>
+        <label>DS_a</label><input type="text" id="DS_a">
+        <label>DS_b</label><input type="text" id="DS_b">
+        <label>DS_c</label><input type="text" id="DS_c">
+
+        <!-- ORGANIZED -->
+        <h3>Organized</h3>
+        <label>ORG_a</label><input type="text" id="ORG_a">
+        <label>ORG_b</label><input type="text" id="ORG_b">
+        <label>ORG_c</label><input type="text" id="ORG_c">
+        <label>ORG_d</label><input type="text" id="ORG_d">
+        <label>ORG_e</label><input type="text" id="ORG_e">
+
+        <!-- READABILITY -->
+        <h3>Readability</h3>
+        <label>RD_a</label><input type="text" id="RD_a">
+        <label>RD_b</label><input type="text" id="RD_b">
+        <label>RD_c</label><input type="text" id="RD_c">
+        <label>RD_d</label><input type="text" id="RD_d">
+
+        <button type="submit">Submit Documentation Feedback</button>
+    </form>
+
+    <p id="messageB"></p>
+</div>
 
 <script src="script.js"></script>
+
 </body>
 </html>
